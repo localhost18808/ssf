@@ -1,0 +1,615 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SSF | Sailor's Sea Fish — Fresh Fish Delivered</title>
+    <meta name="description" content="SSF (Sailor's Sea Fish) delivers premium fresh fish and seafood to your doorstep with quality you can trust.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <noscript>
+        <div style="padding:16px;background:#0a0a0a;color:#fff;text-align:center;">
+            Please enable JavaScript to use the SSF shopping cart, search, and checkout.
+        </div>
+    </noscript>
+    <!-- TOP UTILITY BAR -->
+    <div class="utility-bar">
+        <div class="utility-left">
+            <span class="utility-item"><i class="fas fa-truck"></i> Free delivery on orders over ৳2,000</span>
+            <span class="utility-item"><i class="fas fa-check-circle"></i> 100% Freshness Guaranteed</span>
+            <span class="utility-item"><i class="fas fa-headset"></i> 24/7 Customer Support</span>
+        </div>
+        <div class="utility-right">
+            <select class="utility-select">
+                <option>📍 Dhaka</option>
+                <option>Chittagong</option>
+                <option>Sylhet</option>
+                <option>Khulna</option>
+            </select>
+            <select class="utility-select">
+                <option>🌐 English</option>
+                <option>বাংলা</option>
+            </select>
+            <a href="#login" class="utility-link">Login / Register</a>
+        </div>
+    </div>
+
+    <!-- MAIN HEADER -->
+    <header class="main-header">
+        <div class="header-container">
+            <button class="mobile-menu-button" data-menu-trigger aria-label="Open navigation menu" aria-controls="mobileDrawer">
+                <i class="fas fa-bars"></i>
+            </button>
+            <!-- Logo -->
+            <div class="logo">
+                <h1>SSF</h1>
+                <p>Fresh Fish. Delivered.</p>
+            </div>
+
+            <!-- Search Bar -->
+            <div class="search-bar-container">
+                <div class="search-bar">
+                    <i class="fas fa-search"></i>
+                    <input 
+                        type="text" 
+                        placeholder="Search fish, seafood, prawns, shrimp..." 
+                        id="searchInput"
+                        class="search-input"
+                    >
+                    <button class="voice-search" title="Voice Search">
+                        <i class="fas fa-microphone"></i>
+                    </button>
+                </div>
+                <div class="search-suggestions" id="searchSuggestions" style="display: none;">
+                    <div class="suggestion-item">Fresh Hilsa Fish</div>
+                    <div class="suggestion-item">Premium Shrimp</div>
+                    <div class="suggestion-item">Live Crab</div>
+                    <div class="suggestion-item">Sea Cucumber</div>
+                </div>
+            </div>
+
+            <!-- Header Right Icons -->
+            <div class="header-right">
+                <div class="header-icon-group">
+                    <button class="header-icon location-btn" title="Select Location">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </button>
+                </div>
+                <div class="header-icon-group">
+                    <button class="header-icon" title="Wishlist" data-wishlist-open>
+                        <i class="far fa-heart"></i>
+                        <span class="icon-badge">0</span>
+                    </button>
+                </div>
+                <div class="header-icon-group notification-group">
+                    <button class="header-icon" title="Notifications" data-notifications aria-label="Notifications">
+                        <i class="far fa-bell"></i>
+                        <span class="icon-badge notification-badge">1</span>
+                    </button>
+                </div>
+                <div class="header-icon-group">
+                    <button class="header-icon" title="Account">
+                        <i class="far fa-user"></i>
+                    </button>
+                </div>
+                <div class="header-icon-group">
+                    <button class="header-icon cart-btn" title="Cart">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="icon-badge cart-count">0</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- MAIN NAVIGATION -->
+        <nav class="main-nav">
+            <div class="nav-container">
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link">Home</a></li>
+                    <li class="nav-item-dropdown">
+                        <a href="#shop" class="nav-link">Shop <i class="fas fa-chevron-down"></i></a>
+                        <div class="mega-menu">
+                            <div class="mega-menu-col">
+                                <h4>Fresh Fish</h4>
+                                <ul>
+                                    <li><a href="#freshwater">Freshwater Fish</a></li>
+                                    <li><a href="#marine">Marine Fish</a></li>
+                                    <li><a href="#premium">Premium Fish</a></li>
+                                    <li><a href="#frozen">Frozen Fish</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-col">
+                                <h4>Seafood</h4>
+                                <ul>
+                                    <li><a href="#prawns">Prawns</a></li>
+                                    <li><a href="#shrimp">Shrimp</a></li>
+                                    <li><a href="#squid">Squid & Octopus</a></li>
+                                    <li><a href="#other">Other Seafood</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-col">
+                                <h4>Shellfish</h4>
+                                <ul>
+                                    <li><a href="#crab">Crab</a></li>
+                                    <li><a href="#lobster">Lobster</a></li>
+                                    <li><a href="#shellfish">Shellfish</a></li>
+                                    <li><a href="#live">Live Fish</a></li>
+                                </ul>
+                            </div>
+                            <div class="mega-menu-col mega-menu-images">
+                                <div class="menu-image">
+                                    <img src="https://via.placeholder.com/120x80?text=Fresh+Fish" alt="Fresh Fish">
+                                    <p>Fresh Catch</p>
+                                </div>
+                                <div class="menu-image">
+                                    <img src="https://via.placeholder.com/120x80?text=Prawns" alt="Prawns">
+                                    <p>Premium Prawns</p>
+                                </div>
+                            </div>
+                        </div>
+                    </li>
+                    <li><a href="#fish" class="nav-link">Fresh Fish</a></li>
+                    <li><a href="#marine" class="nav-link">Marine Fish</a></li>
+                    <li><a href="#seafood" class="nav-link">Seafood</a></li>
+                    <li><a href="#shellfish" class="nav-link">Shellfish</a></li>
+                    <li><a href="#premium" class="nav-link">Premium</a></li>
+                    <li><a href="#offers" class="nav-link special">Offers <i class="fas fa-bolt"></i></a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <!-- MOBILE DRAWER OVERLAY -->
+    <div class="mobile-drawer-overlay" id="mobileDrawerOverlay"></div>
+
+    <!-- MOBILE DRAWER MENU -->
+    <div class="mobile-drawer" id="mobileDrawer">
+        <div class="mobile-drawer-content">
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#fish" class="nav-link">Fresh Fish</a></li>
+                <li><a href="#marine" class="nav-link">Marine Fish</a></li>
+                <li><a href="#seafood" class="nav-link">Seafood</a></li>
+                <li><a href="#shellfish" class="nav-link">Shellfish</a></li>
+                <li><a href="#premium" class="nav-link">Premium</a></li>
+                <li><a href="#offers" class="nav-link special">Offers <i class="fas fa-bolt"></i></a></li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- MOBILE BOTTOM NAVIGATION -->
+    <nav class="mobile-bottom-nav" id="mobileBottomNav">
+        <button class="bottom-nav-item active" data-nav="home">
+            <i class="fas fa-home"></i>
+            <span>Home</span>
+        </button>
+        <button class="bottom-nav-item" data-nav="shop">
+            <i class="fas fa-fish"></i>
+            <span>Fish</span>
+        </button>
+        <button class="bottom-nav-item" data-nav="cart">
+            <i class="fas fa-shopping-cart"></i>
+            <span>Cart</span>
+            <span class="bottom-nav-badge cart-count-badge">0</span>
+        </button>
+        <button class="bottom-nav-item" data-nav="account">
+            <i class="fas fa-user"></i>
+            <span>Account</span>
+        </button>
+    </nav>
+
+    <!-- CART PAGE -->
+    <section class="app-page" id="cartPage" aria-labelledby="cartPageTitle">
+        <div class="container">
+            <div class="page-heading"><p class="eyebrow">YOUR SSF ORDER</p><h2 id="cartPageTitle">Shopping Cart</h2><p>Review your fresh seafood before checkout.</p></div>
+            <div class="page-card">
+                <div class="cart-item-list" id="cartPageItems"></div>
+                <div class="page-cart-summary"><span>Subtotal</span><strong id="cartPageTotal">৳0</strong><button class="btn btn-primary" data-page-checkout>Proceed to checkout</button></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ACCOUNT PAGE -->
+    <section class="app-page" id="accountPage" aria-labelledby="accountPageTitle">
+        <div class="container">
+            <div class="page-heading"><p class="eyebrow">SSF MEMBER AREA</p><h2 id="accountPageTitle">My Account</h2><p>Manage your SSF profile and shopping activity.</p></div>
+            <div class="page-card account-page-card">
+                <div class="account-avatar">SSF</div><h3 id="accountPageEmail">Guest shopper</h3><p id="accountPageIntro">Sign in to view your orders, wishlist, and saved details.</p>
+                <div class="account-links"><button data-account-action="orders">Order history</button><button data-wishlist-open>Wishlist</button><button data-account-action="addresses">Saved addresses</button></div>
+                <button class="btn btn-primary" data-account-login>Sign in or create account</button>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+        <div class="hero-background">
+            <img src="https://via.placeholder.com/1920x500?text=Premium+Seafood" alt="Hero Background">
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h2 class="hero-headline">Fresh Fish.<br><strong>Straight From The Sea.</strong></h2>
+            <p class="hero-subtext">Premium quality fish, carefully selected and delivered fresh to your doorstep.</p>
+            <div class="hero-cta">
+                <button class="btn btn-primary" data-scroll-target="fish">Shop Fresh Fish</button>
+                <button class="btn btn-secondary" data-scroll-target="shop">Explore Seafood</button>
+            </div>
+            <div class="freshness-badge">
+                <i class="fas fa-certificate"></i>
+                <span>100% Freshness Guaranteed</span>
+            </div>
+            <div class="hero-meta">
+                <span><strong>24h</strong> cold-chain delivery</span>
+                <span><strong>4.9/5</strong> customer rating</span>
+                <span><strong>10k+</strong> happy customers</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CATEGORY SECTION -->
+    <section class="categories" id="shop">
+        <div class="container">
+            <h3 class="section-title" id="seafood">Browse by Category</h3>
+            <div class="categories-grid">
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://via.placeholder.com/150x150?text=Freshwater" alt="Freshwater Fish" id="freshwater">
+                    </div>
+                    <h4>Freshwater Fish</h4>
+                    <p>248 products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://via.placeholder.com/150x150?text=Marine" alt="Marine Fish" id="marine">
+                    </div>
+                    <h4>Marine Fish</h4>
+                    <p>186 products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://via.placeholder.com/150x150?text=Prawns" alt="Prawns" id="prawns">
+                    </div>
+                    <h4>Prawns</h4>
+                    <p>92 products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://via.placeholder.com/150x150?text=Shrimp" alt="Shrimp" id="shrimp">
+                    </div>
+                    <h4>Shrimp</h4>
+                    <p>76 products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://via.placeholder.com/150x150?text=Crab" alt="Crab" id="crab">
+                    </div>
+                    <h4>Crab</h4>
+                    <p>64 products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://via.placeholder.com/150x150?text=Lobster" alt="Lobster" id="lobster">
+                    </div>
+                    <h4>Lobster</h4>
+                    <p>48 products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://via.placeholder.com/150x150?text=Squid" alt="Squid" id="squid">
+                    </div>
+                    <h4>Squid & Octopus</h4>
+                    <p>82 products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://via.placeholder.com/150x150?text=Shellfish" alt="Shellfish" id="shellfish">
+                    </div>
+                    <h4>Shellfish</h4>
+                    <p>156 products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://via.placeholder.com/150x150?text=Frozen" alt="Frozen" id="frozen">
+                    </div>
+                    <h4>Frozen Seafood</h4>
+                    <p>203 products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://via.placeholder.com/150x150?text=Premium" alt="Premium" id="premium">
+                    </div>
+                    <h4>Premium Fish</h4>
+                    <p>54 products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://via.placeholder.com/150x150?text=Live" alt="Live" id="live">
+                    </div>
+                    <h4>Live Fish</h4>
+                    <p>38 products</p>
+                </div>
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://via.placeholder.com/150x150?text=Offers" alt="Offers" id="offers">
+                    </div>
+                    <h4>Special Offers</h4>
+                    <p>Dynamic deals</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FEATURED PRODUCTS SECTION -->
+    <section class="featured-products" id="fish">
+        <div class="container">
+            <div class="fish-paradise-banner">
+                <div>
+                    <span class="eyebrow">WELCOME TO THE FISH PARADISE</span>
+                    <h3>Find your next favourite catch</h3>
+                    <p>Fresh from trusted waters, chilled with care, and ready for your table today.</p>
+                </div>
+                <div class="fish-paradise-stats"><strong>29+</strong><span>fresh catches<br>to explore</span></div>
+            </div>
+            <div class="fish-catalog-heading"><div><span class="eyebrow">HANDPICKED DAILY</span><h3 class="section-title">Fresh Picks For You</h3></div><span class="catalog-note"><i class="fas fa-snowflake"></i> Cold-chain fresh</span></div>
+            <div class="fish-filters" role="group" aria-label="Filter fish by category">
+                <button class="fish-filter active" data-fish-filter="all"><i class="fas fa-water"></i> All fish</button>
+                <button class="fish-filter" data-fish-filter="Fresh"><i class="fas fa-fish"></i> Fresh</button>
+                <button class="fish-filter" data-fish-filter="Frozen"><i class="fas fa-snowflake"></i> Frozen</button>
+                <button class="fish-filter" data-fish-filter="Live"><i class="fas fa-circle"></i> Live</button>
+                <button class="fish-filter" data-fish-filter="Premium"><i class="fas fa-crown"></i> Premium</button>
+            </div>
+            <div class="shop-toolbar">
+                <span><strong id="productCount">29</strong> products</span>
+                <select id="sortProducts" aria-label="Sort products">
+                    <option value="recommended">Recommended</option>
+                    <option value="price-low">Price: low to high</option>
+                    <option value="price-high">Price: high to low</option>
+                    <option value="rating">Top rated</option>
+                </select>
+            </div>
+            <div class="products-grid" id="productsGrid">
+                <!-- Products will be generated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <section class="offers-panel" id="offers">
+        <div class="container offers-inner">
+            <div>
+                <span class="eyebrow">LIMITED-TIME SAVINGS</span>
+                <h3>Today's Best Deals</h3>
+                <p>Premium cuts, better prices. Fresh stock is limited each day.</p>
+            </div>
+            <div class="offer-price"><span>UP TO</span><strong>25%</strong><span>OFF</span></div>
+            <div><small class="offer-timer-label">OFFER ENDS IN</small><strong class="offer-timer" id="offerTimer">08:00:00</strong></div>
+            <button class="btn btn-primary" data-offers>Shop Deals</button>
+        </div>
+    </section>
+
+    <section class="freshness-section" id="freshness">
+        <div class="container freshness-grid">
+            <div>
+                <span class="eyebrow">THE SSF PROMISE</span>
+                <h3>Freshness You Can Trust.</h3>
+                <p>From careful selection to hygienic processing, every order is handled with care and delivered fast.</p>
+                <a class="btn btn-primary" href="#about">Why SSF</a>
+            </div>
+            <ul>
+                <li><i class="fas fa-check"></i> Carefully selected fish</li>
+                <li><i class="fas fa-check"></i> Hygienic processing</li>
+                <li><i class="fas fa-check"></i> Secure cold-chain packaging</li>
+                <li><i class="fas fa-check"></i> Fast doorstep delivery</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="steps-section">
+        <div class="container">
+            <h3 class="section-title">Fresh Fish, Made Simple</h3>
+            <div class="steps-grid">
+                <div class="step-card"><b>01</b><h4>Choose Your Fish</h4><p>Browse trusted fresh and premium picks.</p></div>
+                <div class="step-card"><b>02</b><h4>Add To Cart</h4><p>Select your preferred weight and quantity.</p></div>
+                <div class="step-card"><b>03</b><h4>Confirm Your Order</h4><p>Choose delivery and payment at checkout.</p></div>
+                <div class="step-card"><b>04</b><h4>Get It Delivered</h4><p>Receive freshness at your doorstep.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+            <h3 class="section-title">Loved By Seafood Lovers</h3>
+            <div class="reviews-grid">
+                <article class="review-card"><div class="review-stars">★★★★★</div><p>“The Hilsa arrived fresh, cleanly packed, and right on time. SSF is now our go-to.”</p><strong>Reza Ahmed</strong><small>Verified purchase</small></article>
+                <article class="review-card"><div class="review-stars">★★★★★</div><p>“Excellent quality and a very smooth ordering experience. The prawns were perfect.”</p><strong>Fatima Khan</strong><small>Verified purchase</small></article>
+                <article class="review-card"><div class="review-stars">★★★★☆</div><p>“Great selection, fair prices, and responsive support. Highly recommended.”</p><strong>Karim Hassan</strong><small>Verified purchase</small></article>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST SECTION -->
+    <section class="trust-section" id="about">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-card">
+                    <i class="fas fa-leaf"></i>
+                    <h4>100% Fresh</h4>
+                    <p>Sourced daily from certified suppliers and delivered within 24 hours</p>
+                </div>
+                <div class="trust-card">
+                    <i class="fas fa-box"></i>
+                    <h4>Secure Packaging</h4>
+                    <p>Specially designed cold chain packaging to maintain freshness</p>
+                </div>
+                <div class="trust-card">
+                    <i class="fas fa-truck"></i>
+                    <h4>Fast Delivery</h4>
+                    <p>Same-day and next-day delivery available in major cities</p>
+                </div>
+                <div class="trust-card">
+                    <i class="fas fa-undo"></i>
+                    <h4>Money Back Guarantee</h4>
+                    <p>Not satisfied? Full refund within 7 days of delivery</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEWSLETTER SECTION -->
+    <section class="newsletter">
+        <div class="container">
+            <h3>Stay Updated With Exclusive Offers</h3>
+            <p>Get the freshest deals delivered to your inbox</p>
+            <form class="newsletter-form">
+                <input type="email" placeholder="Enter your email address" class="newsletter-input">
+                <button class="btn btn-primary">Subscribe</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <h5>About SSF</h5>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#careers">Careers</a></li>
+                        <li><a href="#press">Press</a></li>
+                        <li><a href="#sustainability">Sustainability</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Shop</h5>
+                    <ul>
+                        <li><a href="#shop">All Fish</a></li>
+                        <li><a href="#deals">Deals</a></li>
+                        <li><a href="#frozen">Frozen Seafood</a></li>
+                        <li><a href="#live">Live Fish</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Customer Service</h5>
+                    <ul>
+                        <li><a href="#contact">Contact Us</a></li>
+                        <li><a href="#faq">FAQ</a></li>
+                        <li><a href="#tracking">Track Order</a></li>
+                        <li><a href="#returns">Returns & Refunds</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Policies</h5>
+                    <ul>
+                        <li><a href="#privacy">Privacy Policy</a></li>
+                        <li><a href="#terms">Terms & Conditions</a></li>
+                        <li><a href="#shipping">Shipping Info</a></li>
+                        <li><a href="#payment">Payment Methods</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h5>Connect With Us</h5>
+                    <div class="social-links">
+                        <a href="#facebook" class="social-link"><i class="fab fa-facebook"></i></a>
+                        <a href="#twitter" class="social-link"><i class="fab fa-twitter"></i></a>
+                        <a href="#instagram" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#linkedin" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 SSF - Sailor's Sea Fish. All rights reserved.</p>
+                <div class="payment-methods">
+                    <i class="fab fa-cc-visa"></i>
+                    <i class="fab fa-cc-mastercard"></i>
+                    <i class="fab fa-cc-paypal"></i>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- CART MODAL -->
+    <div class="modal" id="cartModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Shopping Cart</h3>
+                <button class="modal-close" onclick="closeModal('cartModal')">&times;</button>
+            </div>
+            <div class="modal-body cart-item-list" id="cartItems">
+                <p class="empty-cart"><i class="fas fa-shopping-basket"></i><br>Your cart is empty</p>
+            </div>
+            <div class="modal-footer">
+                <div class="cart-total">
+                    <span>Subtotal:</span>
+                    <span id="cartTotal">৳0</span>
+                </div>
+                <button class="btn btn-primary" data-checkout style="width: 100%; cursor: pointer;">Proceed to Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- QUICK VIEW MODAL -->
+    <div class="modal" id="quickViewModal" style="display: none;"></div>
+
+    <!-- CHECKOUT MODAL -->
+    <div class="modal" id="checkoutModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3>Secure Checkout</h3>
+                <button class="modal-close" data-close="checkoutModal">&times;</button>
+            </div>
+            <form class="checkout-form" id="checkoutForm">
+                <label>Customer information<input required type="text" name="name" placeholder="Full name"></label>
+                <label>Phone number<input required type="tel" name="phone" placeholder="01XXXXXXXXX"></label>
+                <label>Delivery address<textarea required name="address" placeholder="House, road, area, city"></textarea></label>
+                <label>Delivery method<select name="delivery"><option>Same-day delivery — ৳120</option><option>Next-day delivery — ৳80</option></select></label>
+                <fieldset><legend>Payment method</legend><label><input type="radio" name="payment" value="cod" checked> Cash on delivery</label><label><input type="radio" name="payment" value="mobile"> bKash / Nagad</label><label><input type="radio" name="payment" value="card"> Card payment</label></fieldset>
+                <div class="checkout-summary"><span>Order total</span><strong id="checkoutTotal">৳0</strong></div>
+                <button class="btn btn-primary" type="submit">Place order securely</button>
+            </form>
+        </div>
+    </div>
+
+    <!-- ACCOUNT MODAL -->
+    <div class="modal" id="accountModal" style="display: none;">
+        <div class="modal-content">
+            <div class="modal-header"><h3>My SSF Account</h3><button class="modal-close" data-close="accountModal">&times;</button></div>
+            <div class="account-panel">
+                <div class="account-avatar">SSF</div><h4 id="accountEmail">Guest shopper</h4><p>Manage your shopping experience</p>
+                <div class="account-links"><button data-account-action="orders">Order history</button><button data-wishlist-open>Wishlist</button><button data-account-action="addresses">Saved addresses</button></div>
+                <button class="btn btn-secondary" data-close="accountModal">Continue shopping</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- AUTH MODAL -->
+    <div class="modal" id="authModal" style="display: none;">
+        <div class="modal-content" style="max-width: 400px;">
+            <div class="modal-header">
+                <h3 id="authTitle">Login</h3>
+                <button class="modal-close" onclick="closeModal('authModal')">&times;</button>
+            </div>
+            <div class="modal-body" style="padding: 20px;">
+                <div id="loginForm" style="display: block;">
+                    <input type="email" placeholder="Email" class="form-input" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 6px; margin-bottom: 12px; font-size: 14px;">
+                    <input type="password" placeholder="Password" class="form-input" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 6px; margin-bottom: 16px; font-size: 14px;">
+                    <button class="btn btn-primary" data-auth-submit style="width: 100%; cursor: pointer;">Login</button>
+                    <p style="text-align: center; margin: 16px 0; color: var(--text-gray); font-size: 14px;">Don't have an account?</p>
+                    <button class="btn btn-secondary" style="width: 100%; cursor: pointer;" onclick="toggleAuthForm()">Create Account</button>
+                </div>
+                <div id="registerForm" style="display: none;">
+                    <input type="text" placeholder="Full Name" class="form-input" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 6px; margin-bottom: 12px; font-size: 14px;">
+                    <input type="email" placeholder="Email" class="form-input" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 6px; margin-bottom: 12px; font-size: 14px;">
+                    <input type="tel" placeholder="Phone" class="form-input" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 6px; margin-bottom: 12px; font-size: 14px;">
+                    <input type="password" placeholder="Password" class="form-input" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 6px; margin-bottom: 16px; font-size: 14px;">
+                    <button class="btn btn-primary" data-auth-submit style="width: 100%; cursor: pointer;">Register</button>
+                    <p style="text-align: center; margin: 16px 0; color: var(--text-gray); font-size: 14px;">Already have an account?</p>
+                    <button class="btn btn-secondary" style="width: 100%; cursor: pointer;" onclick="toggleAuthForm()">Login</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="./data.js"></script>
+    <script src="./app.js"></script>
